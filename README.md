@@ -1,1 +1,1 @@
-# nynthiq-media
+Public media hosting for NYNTHIQ social posts.
